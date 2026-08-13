@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+python-multipart
+pypdf
+pdfplumber
+reportlab
+pytesseract
+pillow
+weasyprint
+argostranslate
+sqlalchemy
+alembic
+python-dotenv
+celery
+redis

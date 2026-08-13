@@ -1,0 +1,59 @@
+# Dependencies & Package Managers
+node_modules/
+**/node_modules/
+.pnpm-store/
+
+# Build & Output Directories
+dist/
+dist-ssr/
+**/dist/
+**/dist-ssr/
+build/
+*.tsbuildinfo
+
+# Python & Virtual Environments
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.venv/
+venv/
+ENV/
+env/
+env.bak/
+venv.bak/
+
+# Testing & Coverage
+coverage/
+.coverage
+.pytest_cache/
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# Environment Variables & Secrets
+.env
+.env.*
+!.env.example
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Temporary Files & Generated Outputs
+*.tmp
+*.temp
+
+# Editor & OS Artifacts
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.swp
+*.swo
